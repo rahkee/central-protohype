@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .strongmind-ui {
+    /* Custom StrongMind UI styles can be added here */
+  }
+}

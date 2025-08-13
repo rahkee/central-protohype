@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "firstName": "Sarah",
+      "lastName": "Johnson",
+      "role": "Guardian",
+      "email": "sarah.johnson@strongmind.com"
+    },
+    {
+      "id": 2,
+      "firstName": "Lisa",
+      "lastName": "Anderson",
+      "role": "Teacher",
+      "email": "lisa.anderson@strongmind.com"
+    },
+    {
+      "id": 3,
+      "firstName": "Alex",
+      "lastName": "Miller",
+      "role": "Student",
+      "email": "alex.miller@strongmind.com"
+    },
+    {
+      "id": 4,
+      "firstName": "Michael",
+      "lastName": "Chen",
+      "role": "Admin",
+      "email": "michael.chen@strongmind.com"
+    }
+  ]
+}

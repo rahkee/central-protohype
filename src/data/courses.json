@@ -1,0 +1,547 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "English",
+      "description": "Comprehensive English language arts course covering reading, writing, grammar, and literature",
+      "objectives": [
+        {
+          "id": 1,
+          "title": "Grammar Fundamentals",
+          "description": "Master the basic building blocks of English grammar",
+          "lessons": [
+            {
+              "id": 1,
+              "title": "Parts of Speech",
+              "content": "Learn about nouns, verbs, adjectives, adverbs, and more",
+              "quiz": {
+                "id": 1,
+                "questions": [
+                  {
+                    "id": 1,
+                    "question": "Which word is a noun in this sentence: 'The quick brown fox jumps'?",
+                    "options": ["quick", "brown", "fox", "jumps"],
+                    "correctAnswer": 2
+                  },
+                  {
+                    "id": 2,
+                    "question": "What part of speech is 'quickly'?",
+                    "options": ["noun", "verb", "adjective", "adverb"],
+                    "correctAnswer": 3
+                  },
+                  {
+                    "id": 3,
+                    "question": "Which word is a verb: 'The student reads books'?",
+                    "options": ["student", "reads", "books", "the"],
+                    "correctAnswer": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": 2,
+              "title": "Sentence Structure",
+              "content": "Understanding subjects, predicates, and sentence types",
+              "quiz": {
+                "id": 2,
+                "questions": [
+                  {
+                    "id": 1,
+                    "question": "What is the subject in: 'The tall building collapsed'?",
+                    "options": ["tall", "building", "collapsed", "the tall building"],
+                    "correctAnswer": 3
+                  },
+                  {
+                    "id": 2,
+                    "question": "Which is a compound sentence?",
+                    "options": ["I like pizza.", "I like pizza, and she likes pasta.", "Because I like pizza.", "The pizza that I like."],
+                    "correctAnswer": 1
+                  },
+                  {
+                    "id": 3,
+                    "question": "What type of sentence is: 'Stop!'?",
+                    "options": ["declarative", "interrogative", "imperative", "exclamatory"],
+                    "correctAnswer": 2
+                  }
+                ]
+              }
+            },
+            {
+              "id": 3,
+              "title": "Punctuation Rules",
+              "content": "Proper use of commas, periods, semicolons, and other punctuation",
+              "quiz": {
+                "id": 3,
+                "questions": [
+                  {
+                    "id": 1,
+                    "question": "Which sentence is punctuated correctly?",
+                    "options": ["Hello, how are you?", "Hello how are you.", "Hello; how are you?", "Hello how are you!"],
+                    "correctAnswer": 0
+                  },
+                  {
+                    "id": 2,
+                    "question": "When should you use a semicolon?",
+                    "options": ["To end a sentence", "To join two related independent clauses", "To introduce a list", "To show possession"],
+                    "correctAnswer": 1
+                  },
+                  {
+                    "id": 3,
+                    "question": "Which uses an apostrophe correctly?",
+                    "options": ["The dog's bone", "The dogs bone", "The dog's' bone", "The dogs' bone's"],
+                    "correctAnswer": 0
+                  }
+                ]
+              }
+            },
+            {
+              "id": 4,
+              "title": "Verb Tenses",
+              "content": "Past, present, future, and perfect tenses",
+              "quiz": {
+                "id": 4,
+                "questions": [
+                  {
+                    "id": 1,
+                    "question": "What tense is 'I have eaten'?",
+                    "options": ["past", "present", "future", "present perfect"],
+                    "correctAnswer": 3
+                  },
+                  {
+                    "id": 2,
+                    "question": "Which is future tense?",
+                    "options": ["I walked", "I walk", "I will walk", "I have walked"],
+                    "correctAnswer": 2
+                  },
+                  {
+                    "id": 3,
+                    "question": "What is the past tense of 'run'?",
+                    "options": ["runned", "ran", "running", "runs"],
+                    "correctAnswer": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": 5,
+              "title": "Subject-Verb Agreement",
+              "content": "Making sure subjects and verbs match in number",
+              "quiz": {
+                "id": 5,
+                "questions": [
+                  {
+                    "id": 1,
+                    "question": "Which is correct?",
+                    "options": ["The dogs runs", "The dogs run", "The dog run", "The dogs running"],
+                    "correctAnswer": 1
+                  },
+                  {
+                    "id": 2,
+                    "question": "Which sentence has correct subject-verb agreement?",
+                    "options": ["Everyone are here", "Everyone is here", "Everyone were here", "Everyone have arrived"],
+                    "correctAnswer": 1
+                  },
+                  {
+                    "id": 3,
+                    "question": "Which is correct with a collective noun?",
+                    "options": ["The team are playing", "The team is playing", "The team were playing", "The team have played"],
+                    "correctAnswer": 1
+                  }
+                ]
+              }
+            }
+          ],
+          "tests": [
+            {
+              "id": 1,
+              "title": "Grammar Fundamentals Test 1",
+              "questions": [
+                {
+                  "id": 1,
+                  "question": "Identify the adjective: 'The beautiful sunset painted the sky orange.'",
+                  "options": ["beautiful", "sunset", "painted", "orange"],
+                  "correctAnswer": 0
+                },
+                {
+                  "id": 2,
+                  "question": "What is the complete subject in: 'The old man with the hat walked slowly'?",
+                  "options": ["The old man", "The old man with the hat", "man", "old man"],
+                  "correctAnswer": 1
+                },
+                {
+                  "id": 3,
+                  "question": "Which sentence needs a comma?",
+                  "options": ["I went to the store", "After the game we went home", "She likes pizza", "The book is red"],
+                  "correctAnswer": 1
+                },
+                {
+                  "id": 4,
+                  "question": "What is the past participle of 'write'?",
+                  "options": ["wrote", "writing", "written", "writes"],
+                  "correctAnswer": 2
+                },
+                {
+                  "id": 5,
+                  "question": "Which demonstrates correct subject-verb agreement?",
+                  "options": ["Neither of the boys are here", "Neither of the boys is here", "Neither of the boys were here", "Neither of the boys have arrived"],
+                  "correctAnswer": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Reading Comprehension",
+          "description": "Develop skills in understanding and analyzing written texts",
+          "lessons": [
+            {
+              "id": 6,
+              "title": "Main Ideas and Details",
+              "content": "Identifying central themes and supporting information",
+              "quiz": {
+                "id": 6,
+                "questions": [
+                  {
+                    "id": 1,
+                    "question": "What is a main idea?",
+                    "options": ["A small detail", "The central point of a passage", "The first sentence", "A supporting fact"],
+                    "correctAnswer": 1
+                  },
+                  {
+                    "id": 2,
+                    "question": "Supporting details help to:",
+                    "options": ["Confuse the reader", "Explain the main idea", "Change the topic", "End the passage"],
+                    "correctAnswer": 1
+                  },
+                  {
+                    "id": 3,
+                    "question": "Where is the main idea often found?",
+                    "options": ["Only at the end", "Only in the middle", "In the first or last sentence", "Never stated directly"],
+                    "correctAnswer": 2
+                  }
+                ]
+              }
+            },
+            {
+              "id": 7,
+              "title": "Context Clues",
+              "content": "Using surrounding text to understand unfamiliar words",
+              "quiz": {
+                "id": 7,
+                "questions": [
+                  {
+                    "id": 1,
+                    "question": "Context clues help you:",
+                    "options": ["Spell words correctly", "Understand unfamiliar words", "Write better sentences", "Remember facts"],
+                    "correctAnswer": 1
+                  },
+                  {
+                    "id": 2,
+                    "question": "Which is a type of context clue?",
+                    "options": ["Definition", "Example", "Synonym", "All of the above"],
+                    "correctAnswer": 3
+                  },
+                  {
+                    "id": 3,
+                    "question": "In 'The enormous elephant was huge', what helps define 'enormous'?",
+                    "options": ["elephant", "was", "huge", "the"],
+                    "correctAnswer": 2
+                  }
+                ]
+              }
+            },
+            {
+              "id": 8,
+              "title": "Making Inferences",
+              "content": "Drawing conclusions from text evidence",
+              "quiz": {
+                "id": 8,
+                "questions": [
+                  {
+                    "id": 1,
+                    "question": "An inference is:",
+                    "options": ["A fact stated in the text", "A conclusion based on evidence", "The author's opinion", "A direct quote"],
+                    "correctAnswer": 1
+                  },
+                  {
+                    "id": 2,
+                    "question": "To make a good inference, you need:",
+                    "options": ["Text evidence", "Background knowledge", "Logical thinking", "All of the above"],
+                    "correctAnswer": 3
+                  },
+                  {
+                    "id": 3,
+                    "question": "If a character is described as 'trembling and pale', you might infer they are:",
+                    "options": ["Happy", "Scared", "Angry", "Tired"],
+                    "correctAnswer": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": 9,
+              "title": "Author's Purpose",
+              "content": "Understanding why authors write: to inform, persuade, or entertain",
+              "quiz": {
+                "id": 9,
+                "questions": [
+                  {
+                    "id": 1,
+                    "question": "The three main purposes for writing are:",
+                    "options": ["Read, write, speak", "Inform, persuade, entertain", "Past, present, future", "Who, what, where"],
+                    "correctAnswer": 1
+                  },
+                  {
+                    "id": 2,
+                    "question": "A recipe's purpose is to:",
+                    "options": ["Entertain", "Persuade", "Inform", "Confuse"],
+                    "correctAnswer": 2
+                  },
+                  {
+                    "id": 3,
+                    "question": "An advertisement's main purpose is usually to:",
+                    "options": ["Inform", "Entertain", "Persuade", "Educate"],
+                    "correctAnswer": 2
+                  }
+                ]
+              }
+            },
+            {
+              "id": 10,
+              "title": "Text Structure",
+              "content": "Recognizing how texts are organized: sequence, compare/contrast, cause/effect",
+              "quiz": {
+                "id": 10,
+                "questions": [
+                  {
+                    "id": 1,
+                    "question": "Which words signal a sequence structure?",
+                    "options": ["However, but", "First, then, finally", "Similarly, likewise", "Because, therefore"],
+                    "correctAnswer": 1
+                  },
+                  {
+                    "id": 2,
+                    "question": "A cause and effect structure shows:",
+                    "options": ["How things are alike", "What happens and why", "Steps in order", "Different opinions"],
+                    "correctAnswer": 1
+                  },
+                  {
+                    "id": 3,
+                    "question": "Compare and contrast structure shows:",
+                    "options": ["Only differences", "Only similarities", "Both similarities and differences", "Neither similarities nor differences"],
+                    "correctAnswer": 2
+                  }
+                ]
+              }
+            }
+          ],
+          "tests": [
+            {
+              "id": 2,
+              "title": "Reading Comprehension Test 1",
+              "questions": [
+                {
+                  "id": 1,
+                  "question": "When identifying the main idea, you should look for:",
+                  "options": ["The most interesting detail", "What the passage is mostly about", "The longest sentence", "The first word"],
+                  "correctAnswer": 1
+                },
+                {
+                  "id": 2,
+                  "question": "Context clues are most helpful when you:",
+                  "options": ["Know all the words", "Encounter unfamiliar vocabulary", "Are reading quickly", "Are taking notes"],
+                  "correctAnswer": 1
+                },
+                {
+                  "id": 3,
+                  "question": "To make a strong inference, you should combine:",
+                  "options": ["Text evidence and prior knowledge", "Opinions and facts", "Questions and answers", "Titles and headings"],
+                  "correctAnswer": 0
+                },
+                {
+                  "id": 4,
+                  "question": "An author writing to persuade might use:",
+                  "options": ["Facts only", "Opinions and emotional appeals", "Simple instructions", "Funny stories"],
+                  "correctAnswer": 1
+                },
+                {
+                  "id": 5,
+                  "question": "Signal words like 'first', 'next', 'finally' indicate:",
+                  "options": ["Compare/contrast structure", "Cause/effect structure", "Sequence structure", "Problem/solution structure"],
+                  "correctAnswer": 2
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "finalTest": {
+        "id": 1,
+        "title": "English Course Final Exam",
+        "description": "Comprehensive test covering all objectives in the English course",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Which sentence demonstrates correct subject-verb agreement?",
+            "options": ["The group of students are studying", "The group of students is studying", "The group of students were studying", "The group of students have studied"],
+            "correctAnswer": 1
+          },
+          {
+            "id": 2,
+            "question": "What is the main idea of a paragraph?",
+            "options": ["The first sentence", "The central point being made", "The longest sentence", "The conclusion"],
+            "correctAnswer": 1
+          },
+          {
+            "id": 3,
+            "question": "Which punctuation mark joins two independent clauses?",
+            "options": ["Comma", "Semicolon", "Apostrophe", "Quotation mark"],
+            "correctAnswer": 1
+          },
+          {
+            "id": 4,
+            "question": "Context clues help readers:",
+            "options": ["Spell correctly", "Understand unfamiliar words", "Write better", "Remember facts"],
+            "correctAnswer": 1
+          },
+          {
+            "id": 5,
+            "question": "What tense is 'I will have finished'?",
+            "options": ["Future", "Present perfect", "Future perfect", "Past perfect"],
+            "correctAnswer": 2
+          },
+          {
+            "id": 6,
+            "question": "An inference is:",
+            "options": ["A stated fact", "A logical conclusion", "An opinion", "A question"],
+            "correctAnswer": 1
+          },
+          {
+            "id": 7,
+            "question": "Which word is an adverb: 'She sang beautifully'?",
+            "options": ["She", "sang", "beautifully", "none"],
+            "correctAnswer": 2
+          },
+          {
+            "id": 8,
+            "question": "The purpose of a persuasive text is to:",
+            "options": ["Inform", "Entertain", "Convince", "Describe"],
+            "correctAnswer": 2
+          },
+          {
+            "id": 9,
+            "question": "Which shows cause and effect?",
+            "options": ["First, then, finally", "Similarly, likewise", "Because, therefore", "However, but"],
+            "correctAnswer": 2
+          },
+          {
+            "id": 10,
+            "question": "What is the past participle of 'go'?",
+            "options": ["went", "going", "gone", "goes"],
+            "correctAnswer": 2
+          },
+          {
+            "id": 11,
+            "question": "Supporting details:",
+            "options": ["Replace the main idea", "Explain the main idea", "Confuse the reader", "Are unnecessary"],
+            "correctAnswer": 1
+          },
+          {
+            "id": 12,
+            "question": "Which sentence type gives a command?",
+            "options": ["Declarative", "Interrogative", "Imperative", "Exclamatory"],
+            "correctAnswer": 2
+          },
+          {
+            "id": 13,
+            "question": "A compound sentence contains:",
+            "options": ["One independent clause", "Two independent clauses", "One dependent clause", "No clauses"],
+            "correctAnswer": 1
+          },
+          {
+            "id": 14,
+            "question": "To identify text structure, look for:",
+            "options": ["Signal words", "The title only", "The length", "The font"],
+            "correctAnswer": 0
+          },
+          {
+            "id": 15,
+            "question": "Which uses apostrophes correctly?",
+            "options": ["The cats toy", "The cat's toy", "The cats' toys'", "The cat's toys'"],
+            "correctAnswer": 1
+          },
+          {
+            "id": 16,
+            "question": "An author's purpose to inform means they want to:",
+            "options": ["Change your mind", "Make you laugh", "Teach you something", "Sell you something"],
+            "correctAnswer": 2
+          },
+          {
+            "id": 17,
+            "question": "Which is a complex sentence?",
+            "options": ["I like pizza.", "I like pizza, and she likes pasta.", "Because I like pizza, I eat it often.", "Pizza is good."],
+            "correctAnswer": 2
+          },
+          {
+            "id": 18,
+            "question": "The complete predicate includes:",
+            "options": ["Only the verb", "The verb and all its modifiers", "Only the subject", "The entire sentence"],
+            "correctAnswer": 1
+          },
+          {
+            "id": 19,
+            "question": "When making inferences, you should use:",
+            "options": ["Only your opinion", "Only text evidence", "Text evidence and background knowledge", "Only what others think"],
+            "correctAnswer": 2
+          },
+          {
+            "id": 20,
+            "question": "Which word signals comparison?",
+            "options": ["Because", "However", "Similarly", "Therefore"],
+            "correctAnswer": 2
+          },
+          {
+            "id": 21,
+            "question": "Present perfect tense uses:",
+            "options": ["will + verb", "have/has + past participle", "verb + ing", "past tense only"],
+            "correctAnswer": 1
+          },
+          {
+            "id": 22,
+            "question": "A topic sentence usually contains:",
+            "options": ["Supporting details", "The main idea", "A conclusion", "A question"],
+            "correctAnswer": 1
+          },
+          {
+            "id": 23,
+            "question": "Which requires a comma?",
+            "options": ["Before a coordinating conjunction in a compound sentence", "After every word", "Never", "Only at the end"],
+            "correctAnswer": 0
+          },
+          {
+            "id": 24,
+            "question": "Text evidence is:",
+            "options": ["Your opinion", "Information from the text", "What you already know", "A guess"],
+            "correctAnswer": 1
+          },
+          {
+            "id": 25,
+            "question": "The best way to find the main idea is to ask:",
+            "options": ["Who wrote this?", "What is this mostly about?", "When was this written?", "Where does this take place?"],
+            "correctAnswer": 1
+          }
+        ]
+      }
+    }
+  ],
+  "metadata": {
+    "totalCourses": 1,
+    "totalObjectives": 2,
+    "totalLessons": 10,
+    "totalQuizzes": 10,
+    "totalTests": 2,
+    "finalTests": 1,
+    "lastUpdated": "2025-01-12"
+  }
+}
